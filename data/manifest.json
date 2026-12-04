@@ -3,13 +3,13 @@
   "providerHealth": [
     {
       "provider": "www.sec.gov",
-      "requests": 18,
-      "successes": 18,
+      "requests": 3,
+      "successes": 3,
       "failures": 0,
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:12:35.693Z",
+      "observedAt": "2026-12-04T21:10:46.199Z",
       "retryAt": null,
       "httpStatus": 200
     },
@@ -21,7 +21,7 @@
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:04:22.330Z",
+      "observedAt": "2026-12-04T21:01:16.887Z",
       "retryAt": null,
       "httpStatus": 200
     },
@@ -33,7 +33,7 @@
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:04:25.093Z",
+      "observedAt": "2026-12-04T21:01:18.800Z",
       "retryAt": null,
       "httpStatus": 200
     },
@@ -45,7 +45,7 @@
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:04:25.592Z",
+      "observedAt": "2026-12-04T21:01:19.301Z",
       "retryAt": null,
       "httpStatus": 200
     },
@@ -57,19 +57,19 @@
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:04:26.091Z",
+      "observedAt": "2026-12-04T21:01:19.802Z",
       "retryAt": null,
       "httpStatus": 200
     },
     {
       "provider": "data.sec.gov",
-      "requests": 1114,
-      "successes": 1114,
+      "requests": 1116,
+      "successes": 1116,
       "failures": 0,
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:14:04.313Z",
+      "observedAt": "2026-12-04T21:10:45.698Z",
       "retryAt": null,
       "httpStatus": 200
     },
@@ -81,7 +81,7 @@
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:04:32.150Z",
+      "observedAt": "2026-12-04T21:01:25.808Z",
       "retryAt": null,
       "httpStatus": 200
     },
@@ -93,7 +93,7 @@
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:05:14.031Z",
+      "observedAt": "2026-12-04T21:01:59.216Z",
       "retryAt": null,
       "httpStatus": 200
     },
@@ -105,7 +105,7 @@
       "quotaFailures": 0,
       "retries": 0,
       "status": "available",
-      "observedAt": "2026-12-04T08:05:07.148Z",
+      "observedAt": "2026-12-04T21:01:54.004Z",
       "retryAt": null,
       "httpStatus": 200
     }
@@ -116,27 +116,27 @@
   },
   "dataQualityVersion": 2,
   "verifiedRevenuePeriods": 490,
-  "generatedAt": "2026-12-04T08:04:20.603Z",
+  "generatedAt": "2026-12-04T21:01:16.382Z",
   "cadence": "Every six hours",
-  "totalListings": 584,
+  "totalListings": 585,
   "researchAudit": {
     "scope": "Automated source and calculation controls; not a certification of individual company underwriting",
     "institutionallyUnderwritten": 0,
     "conditionalValuationScenarios": 180,
     "limitedCrossChecks": 342,
-    "evidenceReviews": 62,
-    "withSourceConditions": 553,
+    "evidenceReviews": 63,
+    "withSourceConditions": 554,
     "newerPeriodicNotInModel": 7,
-    "newerResultsDisclosure": 17
+    "newerResultsDisclosure": 16
   },
-  "interimReady": 494,
-  "ttmReady": 485,
-  "referencesReady": 584,
-  "waccReady": 540,
-  "companyIndustryMappings": 562,
-  "revenuePaths": 582,
-  "dividendPaths": 571,
-  "financialsReady": 556,
+  "interimReady": 495,
+  "ttmReady": 486,
+  "referencesReady": 585,
+  "waccReady": 541,
+  "companyIndustryMappings": 563,
+  "revenuePaths": 583,
+  "dividendPaths": 572,
+  "financialsReady": 557,
   "numericalAnswers": 522,
   "rows": [
     {
@@ -179,7 +179,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -205,7 +205,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -231,7 +231,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -271,7 +271,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -313,7 +313,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -355,7 +355,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -397,7 +397,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -437,7 +437,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -479,7 +479,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -521,7 +521,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -563,7 +563,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -605,7 +605,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -647,7 +647,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -689,7 +689,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -731,7 +731,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -773,7 +773,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -815,7 +815,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -857,7 +857,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -899,7 +899,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -941,7 +941,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -983,7 +983,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1022,7 +1022,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1061,7 +1061,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1103,7 +1103,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1145,7 +1145,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1187,7 +1187,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1223,7 +1223,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1265,7 +1265,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1307,7 +1307,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1347,7 +1347,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1389,7 +1389,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1431,7 +1431,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -1473,7 +1473,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1515,7 +1515,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -1557,7 +1557,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1599,7 +1599,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1641,7 +1641,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1683,7 +1683,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1725,7 +1725,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1767,7 +1767,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1807,7 +1807,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 2,
@@ -1847,7 +1847,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1883,7 +1883,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1925,7 +1925,7 @@
       "dividend": "ready",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -1967,7 +1967,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 4,
@@ -2009,7 +2009,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2051,7 +2051,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2093,7 +2093,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2135,7 +2135,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2177,7 +2177,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2219,7 +2219,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -2261,7 +2261,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2303,7 +2303,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2345,7 +2345,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2387,7 +2387,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -2429,7 +2429,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2471,7 +2471,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2513,7 +2513,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -2555,7 +2555,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2597,7 +2597,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2639,7 +2639,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2681,7 +2681,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2723,7 +2723,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2765,7 +2765,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2805,7 +2805,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2845,7 +2845,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -2887,7 +2887,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2929,7 +2929,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -2971,7 +2971,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3013,7 +3013,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3055,7 +3055,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3097,7 +3097,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3139,7 +3139,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3181,7 +3181,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3223,7 +3223,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -3265,7 +3265,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3307,7 +3307,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3349,7 +3349,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -3391,7 +3391,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3433,7 +3433,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3475,7 +3475,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3511,7 +3511,7 @@
       "dividend": "ready",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3552,7 +3552,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3594,7 +3594,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3636,7 +3636,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3678,7 +3678,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -3720,7 +3720,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3762,7 +3762,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3804,7 +3804,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3846,7 +3846,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3888,7 +3888,7 @@
       "dividend": "stale",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -3930,7 +3930,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -3972,7 +3972,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4014,7 +4014,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4056,7 +4056,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4098,7 +4098,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4140,7 +4140,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4182,7 +4182,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4224,7 +4224,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4266,7 +4266,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -4308,7 +4308,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4350,7 +4350,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4392,7 +4392,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4434,7 +4434,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4476,7 +4476,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4518,7 +4518,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -4560,7 +4560,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4602,7 +4602,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4644,7 +4644,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4686,7 +4686,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4728,7 +4728,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4770,7 +4770,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4812,7 +4812,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4854,7 +4854,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4894,7 +4894,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4934,7 +4934,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -4976,7 +4976,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5018,7 +5018,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5060,7 +5060,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -5102,7 +5102,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5144,7 +5144,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5186,7 +5186,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5228,7 +5228,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5270,7 +5270,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5312,7 +5312,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5354,7 +5354,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5396,7 +5396,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5438,7 +5438,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5480,7 +5480,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5522,7 +5522,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -5564,7 +5564,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5606,7 +5606,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5645,7 +5645,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5687,7 +5687,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5729,7 +5729,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5771,7 +5771,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5813,7 +5813,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5853,7 +5853,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5895,7 +5895,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -5935,7 +5935,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -5977,7 +5977,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6019,7 +6019,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6061,7 +6061,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6103,7 +6103,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6145,7 +6145,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -6181,7 +6181,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6221,7 +6221,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6263,7 +6263,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6305,7 +6305,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6347,7 +6347,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6389,7 +6389,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6430,7 +6430,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6472,7 +6472,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6514,7 +6514,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6554,7 +6554,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6596,7 +6596,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6638,7 +6638,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6680,7 +6680,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6720,7 +6720,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6762,7 +6762,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6804,7 +6804,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6846,7 +6846,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6888,7 +6888,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6930,7 +6930,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -6972,7 +6972,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7014,7 +7014,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7056,7 +7056,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7098,7 +7098,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7140,7 +7140,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7182,7 +7182,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -7224,7 +7224,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7266,7 +7266,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7308,7 +7308,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -7350,7 +7350,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -7392,7 +7392,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 4,
@@ -7434,7 +7434,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7476,7 +7476,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7518,7 +7518,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7560,7 +7560,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7602,7 +7602,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7644,7 +7644,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7684,7 +7684,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -7726,7 +7726,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7768,7 +7768,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 4,
@@ -7810,7 +7810,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7852,7 +7852,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7894,7 +7894,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7936,7 +7936,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -7978,7 +7978,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8020,7 +8020,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8062,7 +8062,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8104,7 +8104,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8146,7 +8146,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8188,7 +8188,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8230,7 +8230,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -8272,7 +8272,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8314,7 +8314,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8356,7 +8356,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8398,7 +8398,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8438,7 +8438,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8480,7 +8480,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8522,7 +8522,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8564,7 +8564,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -8606,7 +8606,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -8648,7 +8648,7 @@
       "dividend": "stale",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8688,7 +8688,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8730,7 +8730,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -8772,7 +8772,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -8814,7 +8814,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8854,7 +8854,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -8896,7 +8896,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -8938,7 +8938,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -8980,7 +8980,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9022,7 +9022,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9064,7 +9064,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9104,7 +9104,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9146,7 +9146,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9186,7 +9186,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9228,7 +9228,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9270,7 +9270,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9312,7 +9312,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9354,7 +9354,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9396,7 +9396,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9438,7 +9438,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9480,7 +9480,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9522,7 +9522,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9564,7 +9564,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9606,7 +9606,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9642,7 +9642,7 @@
       "dividend": "stale",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9684,7 +9684,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9726,7 +9726,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9768,7 +9768,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9810,7 +9810,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9852,7 +9852,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9894,7 +9894,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -9936,7 +9936,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -9978,7 +9978,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10020,7 +10020,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10062,7 +10062,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10104,7 +10104,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10146,7 +10146,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10188,7 +10188,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10230,7 +10230,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10271,7 +10271,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10313,7 +10313,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10355,7 +10355,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -10397,7 +10397,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -10439,7 +10439,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -10481,7 +10481,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10523,7 +10523,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10565,7 +10565,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10607,7 +10607,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10647,7 +10647,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10689,7 +10689,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -10731,7 +10731,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10773,7 +10773,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10815,7 +10815,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10857,7 +10857,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -10893,7 +10893,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -10935,7 +10935,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -10977,7 +10977,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11019,7 +11019,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11061,7 +11061,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11097,7 +11097,7 @@
       "dividend": "ready",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11139,7 +11139,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11181,7 +11181,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11223,7 +11223,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11265,7 +11265,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11307,7 +11307,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11347,7 +11347,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11389,7 +11389,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -11429,7 +11429,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11465,7 +11465,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11507,7 +11507,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11549,7 +11549,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11591,7 +11591,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11633,7 +11633,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11675,7 +11675,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11717,7 +11717,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11759,7 +11759,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11801,7 +11801,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11843,7 +11843,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -11885,7 +11885,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11927,7 +11927,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -11969,7 +11969,7 @@
       "dividend": "ready",
       "answerMethod": "ri",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12011,7 +12011,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12053,7 +12053,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12095,7 +12095,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12137,7 +12137,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12177,7 +12177,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12219,7 +12219,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12261,7 +12261,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -12303,7 +12303,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -12345,7 +12345,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12387,7 +12387,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12429,7 +12429,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12471,7 +12471,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12513,7 +12513,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -12555,7 +12555,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12597,7 +12597,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -12639,7 +12639,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12679,7 +12679,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12721,7 +12721,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12763,7 +12763,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12805,7 +12805,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12846,7 +12846,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12886,7 +12886,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12928,7 +12928,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -12970,7 +12970,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13012,7 +13012,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -13054,7 +13054,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13096,7 +13096,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13138,7 +13138,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13180,7 +13180,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13222,7 +13222,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13264,7 +13264,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13306,7 +13306,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13348,7 +13348,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13390,7 +13390,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13432,7 +13432,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13474,7 +13474,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13516,7 +13516,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13558,7 +13558,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13600,7 +13600,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13642,7 +13642,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13684,7 +13684,7 @@
       "dividend": "stale",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13726,7 +13726,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13768,7 +13768,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -13810,7 +13810,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13852,7 +13852,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -13894,7 +13894,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13936,7 +13936,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -13976,7 +13976,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14018,7 +14018,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14060,7 +14060,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -14102,7 +14102,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14144,7 +14144,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -14186,7 +14186,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14228,7 +14228,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14270,7 +14270,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14312,7 +14312,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -14354,7 +14354,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14396,7 +14396,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14438,7 +14438,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14480,7 +14480,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14522,7 +14522,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14564,7 +14564,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14606,7 +14606,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14648,7 +14648,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14688,7 +14688,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14728,7 +14728,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14768,7 +14768,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14810,7 +14810,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -14852,7 +14852,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14894,7 +14894,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -14936,7 +14936,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -14978,7 +14978,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -15020,7 +15020,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15062,7 +15062,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -15104,7 +15104,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15146,7 +15146,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15188,7 +15188,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15227,7 +15227,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15269,7 +15269,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -15311,7 +15311,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15353,7 +15353,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15395,7 +15395,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15437,7 +15437,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15479,7 +15479,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15521,7 +15521,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15563,7 +15563,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15605,7 +15605,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15647,7 +15647,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15689,7 +15689,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15731,7 +15731,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15773,7 +15773,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15815,7 +15815,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15857,7 +15857,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15899,7 +15899,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15941,7 +15941,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -15983,7 +15983,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16025,7 +16025,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16067,7 +16067,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -16109,7 +16109,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16151,7 +16151,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16193,7 +16193,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16235,7 +16235,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16277,7 +16277,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16319,7 +16319,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16361,7 +16361,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16403,7 +16403,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16445,7 +16445,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16487,7 +16487,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16529,7 +16529,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16571,7 +16571,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16613,7 +16613,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16655,7 +16655,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16697,7 +16697,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16739,7 +16739,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -16781,7 +16781,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16823,7 +16823,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16865,7 +16865,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16907,7 +16907,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16949,7 +16949,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -16991,7 +16991,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -17033,7 +17033,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17075,7 +17075,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17117,7 +17117,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17159,7 +17159,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17201,7 +17201,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17243,7 +17243,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17285,7 +17285,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17327,7 +17327,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17369,7 +17369,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -17411,7 +17411,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17453,7 +17453,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17495,7 +17495,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -17537,7 +17537,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17579,7 +17579,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17621,7 +17621,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17663,7 +17663,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17705,7 +17705,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17747,7 +17747,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17789,7 +17789,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17831,7 +17831,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17873,7 +17873,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -17915,7 +17915,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17957,7 +17957,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -17999,7 +17999,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18041,7 +18041,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -18083,7 +18083,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18125,7 +18125,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18167,7 +18167,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18209,7 +18209,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18251,7 +18251,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18293,7 +18293,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18335,7 +18335,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18377,7 +18377,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18419,7 +18419,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -18459,7 +18459,49 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
+    },
+    {
+      "revenueProofs": 0,
+      "research": {
+        "method": "review",
+        "valueKind": "review",
+        "qualityConditions": 13,
+        "latestKnownPeriodic": "2026-09-30",
+        "newerPeriodicNotInModel": false,
+        "newerResultsDisclosure": false,
+        "newerVerifiedRelease": false,
+        "institutionalUnderwritingEstablished": false
+      },
+      "latestInterim": "2026-09-30",
+      "ttm": "2026-09-30",
+      "industry": "Financial Svcs. (Non-bank & Insurance )",
+      "sic": "6162",
+      "referenceAsOf": "2026-01",
+      "wacc": 0.06825750788089907,
+      "costEquity": 0.091762,
+      "revenueGrowth": [
+        -0.03446240833452095,
+        -0.03446240833452095,
+        -0.03446240833452095,
+        -0.03446240833452095,
+        -0.03446240833452095
+      ],
+      "dividendGrowth": [
+        0.2202,
+        0.18016,
+        0.14012,
+        0.10008,
+        0.06003999999999998
+      ],
+      "symbol": "NYSE:RKT",
+      "currency": "USD",
+      "financials": "ready",
+      "financialPeriod": "2025-12-31",
+      "dividend": "unavailable",
+      "answerMethod": "review",
+      "numericalAnswer": false,
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18501,7 +18543,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 2,
@@ -18543,7 +18585,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18583,7 +18625,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18625,7 +18667,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -18667,7 +18709,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18709,7 +18751,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18751,7 +18793,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18793,7 +18835,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18835,7 +18877,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18877,7 +18919,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 2,
@@ -18912,7 +18954,7 @@
       "dividend": "stale",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18954,7 +18996,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -18996,7 +19038,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -19038,7 +19080,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -19080,7 +19122,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -19122,7 +19164,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -19164,7 +19206,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19206,7 +19248,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -19248,7 +19290,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19290,7 +19332,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 2,
@@ -19332,7 +19374,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19374,7 +19416,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19416,7 +19458,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19458,7 +19500,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19500,7 +19542,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19542,7 +19584,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19584,7 +19626,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19626,7 +19668,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19666,7 +19708,7 @@
       "dividend": "stale",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19708,7 +19750,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19748,7 +19790,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19790,7 +19832,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19832,7 +19874,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19874,7 +19916,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19916,7 +19958,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -19958,7 +20000,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20000,7 +20042,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20042,7 +20084,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20084,7 +20126,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20126,7 +20168,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20164,7 +20206,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20204,7 +20246,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20246,7 +20288,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20288,7 +20330,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20330,7 +20372,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20372,7 +20414,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20414,7 +20456,7 @@
       "dividend": "ready",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -20456,7 +20498,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20498,7 +20540,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20540,7 +20582,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20582,7 +20624,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20624,7 +20666,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -20666,7 +20708,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20708,7 +20750,7 @@
       "dividend": "ready",
       "answerMethod": "ri",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20748,7 +20790,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20756,14 +20798,14 @@
         "method": "earnings",
         "valueKind": "cross-check",
         "qualityConditions": 10,
-        "latestKnownPeriodic": "2026-07-31",
+        "latestKnownPeriodic": "2026-10-31",
         "newerPeriodicNotInModel": false,
-        "newerResultsDisclosure": true,
+        "newerResultsDisclosure": false,
         "newerVerifiedRelease": false,
         "institutionalUnderwritingEstablished": false
       },
-      "latestInterim": "2026-07-31",
-      "ttm": "2026-07-31",
+      "latestInterim": "2026-10-31",
+      "ttm": "2026-10-31",
       "industry": "Software (System & Application)",
       "sic": "7372",
       "referenceAsOf": "2026-01",
@@ -20790,7 +20832,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20832,7 +20874,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20874,7 +20916,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20916,7 +20958,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -20958,7 +21000,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -21000,7 +21042,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21042,7 +21084,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -21084,7 +21126,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -21126,7 +21168,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21167,7 +21209,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21209,7 +21251,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21251,7 +21293,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21287,7 +21329,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21329,7 +21371,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -21371,7 +21413,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -21413,7 +21455,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21455,7 +21497,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -21497,7 +21539,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -21539,7 +21581,7 @@
       "dividend": "ready",
       "answerMethod": "ri",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21581,7 +21623,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21623,7 +21665,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21665,7 +21707,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21706,7 +21748,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -21748,7 +21790,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21790,7 +21832,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21832,7 +21874,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21874,7 +21916,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21916,7 +21958,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21956,7 +21998,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -21996,7 +22038,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22034,7 +22076,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -22076,7 +22118,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22116,7 +22158,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22154,7 +22196,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22193,7 +22235,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22233,7 +22275,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22267,7 +22309,7 @@
       "dividend": "ready",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22307,7 +22349,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22347,7 +22389,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22385,7 +22427,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22425,7 +22467,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22467,7 +22509,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22507,7 +22549,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22547,7 +22589,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22589,7 +22631,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -22631,7 +22673,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22669,7 +22711,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22707,7 +22749,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22747,7 +22789,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22785,7 +22827,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22823,7 +22865,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -22865,7 +22907,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22903,7 +22945,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22941,7 +22983,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -22981,7 +23023,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23021,7 +23063,7 @@
       "dividend": "unavailable",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 3,
@@ -23061,7 +23103,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23101,7 +23143,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23141,7 +23183,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23179,7 +23221,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23217,7 +23259,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -23259,7 +23301,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23299,7 +23341,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23337,7 +23379,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23379,7 +23421,7 @@
       "dividend": "ready",
       "answerMethod": "ri",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23419,7 +23461,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23457,7 +23499,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23498,7 +23540,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23538,7 +23580,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23580,7 +23622,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23620,7 +23662,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23660,7 +23702,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 5,
@@ -23702,7 +23744,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23742,7 +23784,7 @@
       "dividend": "stale",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23820,7 +23862,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23862,7 +23904,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23903,7 +23945,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23943,7 +23985,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -23983,7 +24025,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24023,7 +24065,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24063,7 +24105,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24101,7 +24143,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24141,7 +24183,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24181,7 +24223,7 @@
       "dividend": "ready",
       "answerMethod": "ddm",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24223,7 +24265,7 @@
       "dividend": "ready",
       "answerMethod": "dcf",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24261,7 +24303,7 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24301,7 +24343,7 @@
       "dividend": "unavailable",
       "answerMethod": "earnings",
       "numericalAnswer": true,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     },
     {
       "revenueProofs": 0,
@@ -24339,68 +24381,68 @@
       "dividend": "unavailable",
       "answerMethod": "review",
       "numericalAnswer": false,
-      "lastSuccess": "2026-12-04T08:04:20.603Z"
+      "lastSuccess": "2026-12-04T21:01:16.382Z"
     }
   ],
   "modelAudit": {
     "schema": 1,
     "policyVersion": "tl-growth-2026-10-v7",
-    "generatedAt": "2026-12-04T08:04:20.603Z",
+    "generatedAt": "2026-12-04T21:01:16.382Z",
     "scope": "Every supported stock, all nine automatic tools using the same validated evidence and calculation engines as the website. Missing evidence and unsuitable models remain explicit.",
-    "stocks": 584,
+    "stocks": 585,
     "counts": {
       "dcf": {
         "valid": 0,
         "partial": 176,
-        "missing": 302,
+        "missing": 303,
         "not_applicable": 106
       },
       "ddm": {
         "valid": 0,
         "partial": 372,
-        "missing": 210,
+        "missing": 211,
         "not_applicable": 2
       },
       "wacc": {
         "valid": 0,
-        "partial": 497,
+        "partial": 498,
         "missing": 26,
         "not_applicable": 61
       },
       "rv": {
         "valid": 0,
         "partial": 501,
-        "missing": 83,
+        "missing": 84,
         "not_applicable": 0
       },
       "eqrv": {
         "valid": 0,
         "partial": 501,
-        "missing": 83,
+        "missing": 84,
         "not_applicable": 0
       },
       "anr": {
         "valid": 0,
         "partial": 0,
-        "missing": 584,
+        "missing": 585,
         "not_applicable": 0
       },
       "ee": {
         "valid": 0,
-        "partial": 548,
+        "partial": 549,
         "missing": 36,
         "not_applicable": 0
       },
       "ri": {
         "valid": 0,
         "partial": 48,
-        "missing": 473,
+        "missing": 474,
         "not_applicable": 63
       },
       "x3sm": {
         "valid": 0,
         "partial": 142,
-        "missing": 336,
+        "missing": 337,
         "not_applicable": 106
       }
     },
